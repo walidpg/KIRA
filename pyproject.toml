@@ -7,10 +7,10 @@ readme = "README.md"
 requires-python = ">=3.10,<4.0"
 
 dependencies = [
-  "google-adk>=1.10.0",
+  "google-adk>=1.28.1",
   "pydantic>=2.11.7",
   "slack_bolt>=1.18.0",
-  "python-dotenv>=1.0.0",
+  "python-dotenv>=1.2.2",
   "apscheduler>=3.10.4",
   "python-dateutil>=2.8.2",
   "litellm>=1.75.5.post1",
@@ -22,7 +22,7 @@ dependencies = [
   "psutil>=7.1.0",
   "pandas>=2.3.3",
   "openpyxl>=3.1.5",
-  "pypdf>=6.1.1",
+  "pypdf>=6.10.2",
   "termcolor>=3.1.0",
   "playwright>=1.52.0",
   "claude-agent-sdk>=0.1.4",
@@ -33,12 +33,12 @@ dependencies = [
   "fastapi>=0.119.0",
   "uvicorn>=0.38.0",
   "websockets>=15.0.1",
-  "python-multipart>=0.0.20",
+  "python-multipart>=0.0.27",
   "authlib>=1.6.5",
   "itsdangerous>=2.2.0",
   "httpx>=0.28.1",
   "tweepy>=4.16.0",
-  "requests>=2.32.0",
+  "requests>=2.33.0",
   "requests-oauthlib>=2.0.0",
   "imageio>=2.37.0",
   "numpy>=2.2.6",
@@ -47,16 +47,16 @@ dependencies = [
   "beautifulsoup4>=4.14.2",
   "matplotlib>=3.10.7",
   "markdown2>=2.5.4",
-  "weasyprint>=66.0",
+  "weasyprint>=68.0",
   "python-docx>=1.2.0",
   "pip-licenses>=5.5.0",
 ]
 
 [dependency-groups]
 dev = [
-    "black>=23.0.0",
+    "black>=26.3.1",
     "devtools>=0.12.2",
-    "flask>=2.3.3",
+    "flask>=3.1.3",
 ]
 
 [tool.black]
